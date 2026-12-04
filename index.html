@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Franyelis Benazir Hilario Beltre - Mis XV Años</title>
+    <meta name="theme-color" content="#0B1630">
+    <meta name="description" content="Te invito a celebrar mis XV años · Martes 29 de diciembre de 2026, 7:00 p.m.">
+    <!-- Vista previa al compartir (WhatsApp, Facebook, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://invitavale.com/XV-Invita-12/">
+    <meta property="og:title" content="Mis XV Años · Franyelis Benazir Hilario Beltre">
+    <meta property="og:description" content="Te invito a celebrar mis XV años · Martes 29 de diciembre, 7:00 p.m.">
+    <meta property="og:image" content="https://invitavale.com/XV-Invita-12/img/og-portada.jpg">
+    <meta property="og:image:secure_url" content="https://invitavale.com/XV-Invita-12/img/og-portada.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Franyelis en sus XV años">
+    <meta property="og:locale" content="es_DO">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://invitavale.com/XV-Invita-12/img/og-portada.jpg">
+    <link rel="preload" as="image" href="img/intro-poster.webp">
+    <link rel="preload" as="image" href="img/portada.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CCSB.css?v=60">
+    <link rel="stylesheet" href="rediseno.css?v=20">
+    <link rel="stylesheet" href="bella.css?v=1">
+</head>
+<body>
+    <div class="main-center">
+        <!-- Modal de Bienvenida -->
+        <div id="welcomeModal" class="modal-overlay intro-overlay" role="button" aria-label="Toca para abrir la invitación" onclick="startIntro()">
+            <div class="intro-bg" aria-hidden="true"></div>
+            <video id="introVideo" class="intro-video" src="intro.mp4" poster="img/intro-poster.webp"
+                   muted playsinline webkit-playsinline preload="auto"></video>
+            <div class="intro-shade" aria-hidden="true"></div>
+            <div class="intro-tap">
+                <img class="welcome-sun intro-sun intro-emblem" src="img/bella/medallon.webp" alt="" aria-hidden="true">
+                <p class="intro-kicker">Mis XV Años</p>
+                <h1 class="intro-name">Franyelis</h1>
+                <span class="intro-hint">Toca para comenzar</span>
+            </div>
+            <button type="button" class="intro-skip" onclick="event.stopPropagation(); finishIntro()">Saltar ›</button>
+            <div class="intro-flash" aria-hidden="true"></div>
+            <div class="intro-lantern intro-rose" aria-hidden="true"><span class="lantern-halo"></span><img class="lantern-light" src="img/bella/rosa-luz.webp" alt=""></div>
+        </div>
+
+        <!-- Reproductor de música -->
+        <div id="musicPlayer" class="music-player" style="display: none;">
+            <button id="musicToggle" class="music-button modern-icon" title="Reproducir/Pausar música">
+                <svg id="volumeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="#fff" stroke="#fff" stroke-width="1"></polygon>
+                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.08" stroke="#fff" stroke-width="2"></path>
+                </svg>
+            </button>
+            <audio id="bgMusic" src="musica.mp3" preload="auto" loop playsinline></audio>
+        </div>
+
+        <div class="page" id="page">
+        <!-- ============ PORTADA ============ -->
+        <div class="hero-section">
+            <div class="hero-sky" aria-hidden="true"></div>
+            <div class="hero-sparkles" aria-hidden="true"></div>
+            <div class="hero-photo-blur" aria-hidden="true"></div>
+            <img class="hero-photo" src="img/portada.webp" alt="Franyelis Benazir Hilario Beltre en sus XV años">
+            <div class="hero-shade" aria-hidden="true"></div>
+
+            <div class="hero-text">
+                <p class="hero-kicker">Mis XV Años</p>
+                <h1 class="names">Franyelis</h1>
+                <p class="hero-surname">Benazir Hilario Beltre</p>
+                <p class="hero-date">29 · 12 · 2026</p>
+                <div class="scroll-indicator">
+                    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pétalos de rosa que caen lentamente por toda la invitación -->
+        <div class="sky-lanterns sky-petals sky-back" aria-hidden="true">
+            <span class="sl sl1"><img src="img/bella/petalo-b.webp" alt=""></span>
+            <span class="sl sl3"><img src="img/bella/petalo-a.webp" alt=""></span>
+            <span class="sl sl6"><img src="img/bella/petalo-e.webp" alt=""></span>
+            <span class="sl sl7"><img src="img/bella/petalo-a.webp" alt=""></span>
+            <span class="sl sl9"><img src="img/bella/petalo-d.webp" alt=""></span>
+            <span class="sl sl10"><img src="img/bella/petalo-a.webp" alt=""></span>
+            <span class="sl sl12"><img src="img/bella/petalo-f.webp" alt=""></span>
+            <span class="sl sl15"><img src="img/bella/petalo-b.webp" alt=""></span>
+            <span class="sl sl18"><img src="img/bella/petalo-c.webp" alt=""></span>
+            <span class="sl sl19"><img src="img/bella/petalo-a.webp" alt=""></span>
+            <span class="sl sl21"><img src="img/bella/petalo-e.webp" alt=""></span>
+            <span class="sl sl22"><img src="img/bella/petalo-b.webp" alt=""></span>
+            <span class="sl sl24"><img src="img/bella/petalo-a.webp" alt=""></span>
+            <span class="sl sl25"><img src="img/bella/petalo-d.webp" alt=""></span>
+            <span class="sl sl28"><img src="img/bella/petalo-f.webp" alt=""></span>
+            <span class="sl sl29"><img src="img/bella/petalo-a.webp" alt=""></span>
+        </div>
+        <div class="sky-lanterns sky-petals sky-front" aria-hidden="true">
+            <span class="sl sl2"><img src="img/bella/petalo-d.webp" alt=""></span>
+            <span class="sl sl4"><img src="img/bella/petalo-c.webp" alt=""></span>
+            <span class="sl sl5"><img src="img/bella/petalo-f.webp" alt=""></span>
+            <span class="sl sl8"><img src="img/bella/petalo-b.webp" alt=""></span>
+            <span class="sl sl11"><img src="img/bella/petalo-c.webp" alt=""></span>
+            <span class="sl sl13"><img src="img/bella/petalo-e.webp" alt=""></span>
+            <span class="sl sl14"><img src="img/bella/petalo-a.webp" alt=""></span>
+            <span class="sl sl16"><img src="img/bella/petalo-d.webp" alt=""></span>
+            <span class="sl sl17"><img src="img/bella/petalo-f.webp" alt=""></span>
+            <span class="sl sl20"><img src="img/bella/petalo-a.webp" alt=""></span>
+            <span class="sl sl23"><img src="img/bella/petalo-b.webp" alt=""></span>
+            <span class="sl sl26"><img src="img/bella/petalo-a.webp" alt=""></span>
+            <span class="sl sl27"><img src="img/bella/petalo-e.webp" alt=""></span>
+            <span class="sl sl30"><img src="img/bella/petalo-c.webp" alt=""></span>
+        </div>
+
+        <!-- ============ CONTENIDO (papel beige + azul marino, vino y dorado) ============ -->
+        <div class="content r-content">
+
+        <!-- Agradecimiento + Mis padres (misma sección) -->
+        <section class="r-sec r-open">
+            <div class="r-sheet">
+                <p class="r-msg">Agradezco a Dios por cada una de las bendiciones que ha puesto en mi vida y, especialmente, a mis padres, por hacer realidad este gran sueño y por acompañarme con amor en cada paso de mi camino.</p>
+                <p class="r-caps">Acompáñame en este día tan especial junto a</p>
+                <h2 class="r-caps-title">Mis Padres</h2>
+                <svg class="r-flourish" viewBox="0 0 240 16" aria-hidden="true"><path d="M2 8h92M146 8h92"/><path d="M104 8c6-6 10-6 16 0-6 6-10 6-16 0zM120 8c6-6 10-6 16 0-6 6-10 6-16 0z"/><circle cx="120" cy="8" r="2.4" class="f"/></svg>
+                <!-- CAMBIAR: nombres de los padres -->
+                <p class="r-parent">Nombre de la mamá</p>
+                <span class="r-amp">&amp;</span>
+                <p class="r-parent">Nombre del papá</p>
+            </div>
+        </section>
+
+        <!-- Foto en arco a todo el ancho + nombre -->
+        <section class="r-portrait">
+            <div class="r-arch-torn">
+                <div class="r-arch">
+                    <img src="img/portada.webp" alt="Franyelis en sus XV años" loading="lazy">
+                </div>
+            </div>
+            <div class="r-name-block">
+                <h2 class="r-name">Franyelis</h2>
+                <p class="r-surname">Benazir Hilario Beltre</p>
+                <img class="r-sun-sm r-fili" src="img/bella/filigrana-2.webp" alt="" aria-hidden="true">
+            </div>
+        </section>
+
+        <!-- Fecha + Faltan + Calendario (azul marino) -->
+        <div class="r-torn r-torn-in" aria-hidden="true"><svg viewBox="0 0 400 60" preserveAspectRatio="none" shape-rendering="geometricPrecision"><path class="t-main" d="M-2,62 L-2,17.9 L0.0,17.9 L5.5,17.5 L11.8,17.5 L18.5,18.8 L24.1,17.5 L30.6,16.1 L38.6,22.6 L44.9,17.9 L50.1,21.1 L56.5,22.6 L62.7,24.2 L69.7,22.3 L75.9,25.0 L81.2,21.0 L87.8,23.5 L93.1,22.4 L100.8,24.7 L105.7,23.2 L112.4,25.2 L117.9,25.5 L124.7,24.3 L132.7,23.7 L137.9,23.9 L144.5,24.1 L149.2,24.8 L157.5,26.1 L162.7,22.8 L169.8,29.2 L174.8,29.6 L180.4,29.0 L188.0,27.8 L195.0,27.6 L201.3,27.8 L205.4,26.3 L213.0,25.3 L217.6,26.2 L224.6,27.0 L232.2,29.1 L236.1,30.8 L242.5,37.1 L249.0,32.9 L257.4,32.8 L263.9,31.8 L269.5,34.6 L273.7,33.8 L280.3,36.0 L287.3,37.3 L294.9,37.7 L299.9,38.1 L306.6,42.9 L313.2,39.5 L319.0,36.8 L323.9,34.9 L332.2,34.2 L336.7,34.6 L345.0,34.9 L348.8,35.9 L355.5,38.7 L363.2,39.0 L369.8,40.0 L374.2,38.6 L381.9,37.4 L388.7,38.6 L393.9,38.8 L400.0,39.4 L402,39.4 L402,62Z"/></svg></div>
+        <section class="r-dark r-count">
+            <div class="r-date">
+                <p class="r-date-day">Martes</p>
+                <p class="r-date-full">29 de diciembre de 2026</p>
+                <p class="r-date-time">7:00 PM</p>
+            </div>
+            <h2 class="r-title r-title-light">Faltan</h2>
+            <svg class="r-flourish r-flourish-light" viewBox="0 0 240 16" aria-hidden="true"><path d="M2 8h92M146 8h92"/><path d="M104 8c6-6 10-6 16 0-6 6-10 6-16 0zM120 8c6-6 10-6 16 0-6 6-10 6-16 0z"/><circle cx="120" cy="8" r="2.4" class="f"/></svg>
+            <div class="r-cd">
+                <div class="r-cd-item"><span class="r-cd-num" id="days">00</span><span class="r-cd-lbl">Días</span></div>
+                <div class="r-cd-item"><span class="r-cd-num" id="hours">00</span><span class="r-cd-lbl">Horas</span></div>
+                <div class="r-cd-item"><span class="r-cd-num" id="minutes">00</span><span class="r-cd-lbl">Minutos</span></div>
+                <div class="r-cd-item"><span class="r-cd-num" id="seconds">00</span><span class="r-cd-lbl">Segundos</span></div>
+            </div>
+            <div class="r-cal" aria-label="Calendario: martes 29 de diciembre de 2026">
+                <p class="r-cal-kicker">¡Agéndalo!</p>
+                <p class="r-cal-month">Diciembre 2026</p>
+                <div class="r-cal-grid" id="rCalGrid"></div>
+            </div>
+        </section>
+
+        <!-- Foto con papel rasgado de color, a todo el ancho -->
+        <div class="r-photo-band" aria-hidden="true">
+            <div class="r-photo-inner"><img src="img/portada.webp" alt="" loading="lazy"></div>
+        </div>
+
+        <!-- Evento -->
+        <section class="r-sec r-event">
+            <img class="r-farol r-candle" src="img/bella/candelabro.webp" alt="" aria-hidden="true">
+            <article class="r-card">
+                <div class="r-icon"><img src="img/bella/icono-corona.png" alt="Corona" class="icon-img"></div>
+                <h2 class="r-title">Fiesta de XV Años</h2>
+                <p class="r-caps">Martes 29 de diciembre, 2026</p>
+                <button class="r-venue" onclick="openLocation('reception')" aria-label="Ver ubicación del Salón de eventos Larimal">
+                    <img src="img/lugar.webp" alt="Salón de eventos Larimal">
+                </button>
+                <div class="r-row">
+                    <span class="r-row-time">7:00 PM</span>
+                    <span class="r-row-bar"></span>
+                    <span class="r-row-place">Salón de eventos Larimal</span>
+                </div>
+                <p class="r-address">Autop. Cnel. Rafael Tomás Fernández Domínguez 5, Santo Domingo 10014</p>
+                <p class="r-note">Te esperamos puntual para disfrutar cada momento</p>
+                <button class="r-btn" onclick="openLocation('reception')">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                    Ver ubicación
+                </button>
+            </article>
+        </section>
+
+
+        <!-- Detalles (papel, cada uno en su tarjeta) -->
+        <section class="r-sec r-details">
+            <h2 class="r-title">Detalles</h2>
+            <svg class="r-flourish" viewBox="0 0 240 16" aria-hidden="true"><path d="M2 8h92M146 8h92"/><path d="M104 8c6-6 10-6 16 0-6 6-10 6-16 0zM120 8c6-6 10-6 16 0-6 6-10 6-16 0z"/><circle cx="120" cy="8" r="2.4" class="f"/></svg>
+            <p class="r-text">Hagamos juntos una fiesta épica. Aquí algunos detalles a tener en cuenta.</p>
+            <div class="r-cards">
+                <article class="r-card">
+                    <div class="r-icon r-icon-wide"><img src="img/bella/vestimenta.webp" alt="Vestido y traje" class="icon-img icon-vestimenta"></div>
+                    <h3 class="r-card-title">Código de Vestimenta</h3>
+                    <button class="r-btn" onclick="showDressCode()">Ver más</button>
+                </article>
+                <article class="r-card">
+                    <div class="r-icon">
+                        <svg width="70" height="70" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="6" y="18" width="52" height="36" rx="6" fill="#6B1424"/>
+                            <rect x="24" y="10" width="16" height="10" rx="2" fill="#6B1424"/>
+                            <circle cx="32" cy="36" r="11" fill="#F4F0FA"/>
+                            <circle cx="32" cy="36" r="6" fill="#6B1424"/>
+                            <circle cx="48" cy="26" r="2.5" fill="#F4F0FA"/>
+                        </svg>
+                    </div>
+                    <h3 class="r-card-title">Comparte tus Fotos</h3>
+                    <p class="r-text">Ayúdanos a capturar cada momento, sube las fotos que tomes durante la fiesta.</p>
+                    <button class="r-btn" onclick="sharePhotos()">Subir fotos</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- Regalo: datos bancarios (azul marino) -->
+        <div class="r-torn r-torn-in" aria-hidden="true"><svg viewBox="0 0 400 60" preserveAspectRatio="none" shape-rendering="geometricPrecision"><path class="t-main" d="M-2,62 L-2,43.7 L0.0,43.7 L5.7,44.0 L13.2,44.5 L18.1,44.1 L24.2,41.2 L32.6,38.7 L38.9,33.8 L42.3,36.2 L51.0,34.2 L55.0,31.7 L63.3,29.5 L67.7,30.9 L75.0,30.7 L80.9,30.4 L88.8,29.5 L94.0,27.1 L99.7,28.2 L105.3,25.4 L111.5,24.6 L119.7,26.3 L126.0,26.2 L130.7,24.4 L138.5,26.0 L144.5,26.6 L149.5,28.6 L155.1,29.9 L161.3,31.1 L169.4,36.6 L174.5,34.8 L180.5,29.0 L188.3,28.7 L193.6,35.7 L198.5,31.1 L206.9,34.0 L213.3,32.8 L217.4,31.5 L223.8,31.8 L229.9,33.5 L237.1,34.1 L242.5,34.5 L250.4,34.8 L257.6,35.0 L263.4,34.0 L267.8,33.7 L275.2,31.5 L280.3,31.9 L288.9,32.6 L292.8,29.6 L299.9,33.1 L304.8,32.6 L313.4,30.9 L318.6,32.5 L326.5,34.7 L331.9,35.1 L336.2,32.5 L343.0,29.7 L349.4,31.2 L357.4,31.5 L361.2,32.7 L368.6,30.4 L375.9,27.8 L380.1,27.2 L387.6,24.9 L393.1,23.9 L400.0,24.3 L402,24.3 L402,62Z"/></svg></div>
+        <section class="r-dark r-gifts">
+            <h2 class="r-title r-title-light">Sugerencia de Regalo</h2>
+            <svg class="r-flourish r-flourish-light" viewBox="0 0 240 16" aria-hidden="true"><path d="M2 8h92M146 8h92"/><path d="M104 8c6-6 10-6 16 0-6 6-10 6-16 0zM120 8c6-6 10-6 16 0-6 6-10 6-16 0z"/><circle cx="120" cy="8" r="2.4" class="f"/></svg>
+            <p class="r-sub-light">Lo más importante para mí es tu presencia en este día tan especial, pero si deseas tener un detalle conmigo, te dejo esta opción.</p>
+            <div class="r-medallion"><img src="img/bella/icono-regalo.png" alt="Regalo"></div>
+            <button class="r-btn r-btn-light" onclick="showGifts()">Ver más</button>
+        </section>
+        <div class="r-torn r-torn-out" aria-hidden="true"><svg viewBox="0 0 400 60" preserveAspectRatio="none" shape-rendering="geometricPrecision"><path class="t-main" d="M-2,-2 L-2,8.6 L0.0,8.6 L6.5,6.5 L13.6,4.3 L17.7,5.2 L24.3,7.4 L32.0,7.9 L38.8,9.6 L43.1,12.5 L50.7,14.8 L56.9,16.0 L61.6,16.7 L68.3,17.1 L74.5,17.9 L80.6,17.0 L87.6,20.3 L94.0,16.1 L99.6,15.2 L105.3,15.4 L111.8,16.0 L120.0,19.4 L124.7,21.7 L129.8,23.2 L136.9,26.4 L143.2,28.0 L150.9,28.1 L156.7,30.9 L162.9,25.9 L169.3,24.7 L174.8,25.8 L180.3,26.9 L186.3,28.0 L193.1,29.1 L199.2,30.5 L205.3,31.1 L213.7,33.6 L217.6,36.4 L225.6,40.1 L232.3,38.2 L238.1,41.2 L244.8,41.0 L251.2,37.4 L256.2,45.3 L263.5,47.0 L269.5,47.3 L276.2,47.6 L279.8,47.8 L288.6,47.9 L292.4,45.8 L299.5,47.5 L305.3,47.9 L313.3,49.2 L318.6,46.2 L324.2,51.3 L330.6,47.2 L336.1,46.9 L343.7,44.7 L350.9,44.0 L356.3,43.9 L361.1,44.3 L367.4,45.1 L373.5,44.7 L381.8,44.3 L386.3,43.9 L393.6,42.7 L400.0,43.2 L402,43.2 L402,-2Z"/></svg></div>
+
+        <!-- Confirmar asistencia (papel) -->
+        <section class="r-sec r-rsvp">
+            <img class="r-flor r-rosa-tallo" src="img/bella/rosa-tallo.webp" alt="" aria-hidden="true">
+            <h2 class="r-title">Confirma tu Asistencia</h2>
+            <svg class="r-flourish" viewBox="0 0 240 16" aria-hidden="true"><path d="M2 8h92M146 8h92"/><path d="M104 8c6-6 10-6 16 0-6 6-10 6-16 0zM120 8c6-6 10-6 16 0-6 6-10 6-16 0z"/><circle cx="120" cy="8" r="2.4" class="f"/></svg>
+            <p class="r-text">Por favor confirma tu asistencia lo antes posible. ¡Será un honor contar contigo!</p>
+            <div class="r-icon">
+                <svg width="80" height="80" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="8" y="4" width="32" height="40" rx="3" fill="#6B1424"/>
+                    <path d="M28 4v9a3 3 0 0 0 3 3h9" fill="#14254A"/>
+                    <rect x="14" y="20" width="20" height="2.4" rx="1.2" fill="#fff"/>
+                    <rect x="14" y="26" width="20" height="2.4" rx="1.2" fill="#fff"/>
+                    <rect x="14" y="32" width="13" height="2.4" rx="1.2" fill="#fff"/>
+                    <circle cx="34" cy="34" r="8" fill="#fff"/>
+                    <path d="M30.5 34l2.3 2.3 4.3-4.6" stroke="#6B1424" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                </svg>
+            </div>
+            <button class="r-btn" onclick="confirmAttendance()">Confirmar por WhatsApp</button>
+        </section>
+
+        <!-- Despedida (azul marino) -->
+        <div class="r-torn r-torn-in" aria-hidden="true"><svg viewBox="0 0 400 60" preserveAspectRatio="none" shape-rendering="geometricPrecision"><path class="t-main" d="M-2,62 L-2,47.3 L0.0,47.3 L6.4,46.5 L11.1,45.3 L19.6,43.7 L23.8,47.4 L32.7,43.8 L38.6,45.2 L44.8,43.2 L51.0,41.6 L56.9,38.5 L61.6,36.4 L68.1,37.7 L76.1,34.8 L79.8,33.6 L87.6,33.8 L92.4,31.4 L100.6,32.8 L105.5,30.3 L111.4,29.4 L118.0,36.8 L126.4,29.8 L131.6,30.3 L137.4,30.5 L143.2,30.5 L151.0,29.8 L156.4,28.1 L162.7,27.7 L169.3,28.5 L176.1,29.1 L182.5,29.0 L186.2,29.2 L194.2,25.9 L200.5,29.5 L206.4,24.0 L212.4,30.2 L218.8,30.7 L226.2,31.2 L231.2,31.8 L237.9,32.5 L242.3,33.2 L251.5,31.5 L256.5,34.3 L263.6,35.7 L269.5,36.6 L274.6,35.8 L281.3,38.4 L288.7,39.4 L294.3,40.3 L300.8,40.4 L305.9,40.2 L313.5,42.3 L319.2,47.3 L323.7,44.8 L330.8,45.6 L336.6,45.9 L342.8,45.8 L350.4,44.4 L356.5,42.8 L363.1,44.8 L368.3,47.3 L375.5,46.5 L380.2,44.9 L386.3,45.9 L393.2,45.7 L400.0,46.3 L402,46.3 L402,62Z"/></svg></div>
+        <footer class="r-dark r-footer">
+            <p class="r-caps r-caps-light">Esperamos contar con tu presencia</p>
+            <img class="r-crown r-crown-sm r-vitral" src="img/bella/vitral.webp" alt="" aria-hidden="true">
+            <p class="r-footer-with">Con cariño,</p>
+            <p class="r-footer-name">Franyelis</p>
+            <p class="r-caps r-caps-light">29 de diciembre, 2026</p>
+        </footer>
+        <div class="r-paper-grain" aria-hidden="true"></div>
+        </div>
+        </div><!-- /page -->
+
+        <!-- Modal Regalo: datos bancarios -->
+        <div id="giftsModal" class="modal-overlay" onclick="closeGiftsModal(event)">
+            <div class="dresscode-modal bank-modal" onclick="event.stopPropagation()" role="dialog" aria-labelledby="bankTitle">
+                <button class="modal-close" onclick="closeGiftsModal()" aria-label="Cerrar">&times;</button>
+                <img class="bank-modal-ico" src="img/bella/sobre.webp" alt="" aria-hidden="true">
+                <h2 class="modal-title-dark" id="bankTitle">Sugerencia de Regalo</h2>
+                <div class="r-bank">
+                    <p class="r-bank-label">Banco Popular</p>
+                    <p class="r-bank-num" id="bankNumber">857902480</p>
+                    <p class="r-bank-holder">A nombre de <b>Roselin Beltre</b></p>
+                    <button class="r-btn r-btn-light" onclick="copyAccount()">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                        Copiar cuenta
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal Dress Code -->
+        <div id="dresscodeModal" class="modal-overlay" onclick="closeDressCodeModal(event)">
+            <div class="dresscode-modal" onclick="event.stopPropagation()">
+                <button class="modal-close" onclick="closeDressCodeModal()" aria-label="Cerrar">&times;</button>
+                <img class="dress-mirror" src="img/bella/libros.webp" alt="" aria-hidden="true">
+                <h2 class="modal-title-dark">Código de Vestimenta</h2>
+                <p class="modal-text-dark"><strong>Formal</strong></p>
+                <p class="modal-text-dark">Damas: vestido largo o de cóctel elegante. Caballeros: traje.</p>
+            </div>
+        </div>
+
+        <!-- Toast notification -->
+        <div id="toast" class="toast"><div id="toastContent"></div></div>
+
+        <script>
+        (function() {
+            try {
+                if ('caches' in window) {
+                    caches.keys().then(keys => keys.forEach(k => caches.delete(k))).catch(() => {});
+                }
+                if ('serviceWorker' in navigator) {
+                    navigator.serviceWorker.getRegistrations().then(regs => regs.forEach(r => r.unregister())).catch(() => {});
+                }
+            } catch(e) {}
+        })();
+        </script>
+        <script src="JAVAB.js?v=60" defer></script>
+        <script src="rediseno.js?v=10" defer></script>
+</body>
+</html>

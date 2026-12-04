@@ -1,0 +1,188 @@
+/* =====================================================================
+   Tema: La Bella y la Bestia — XV de Franyelis
+   Paleta: rojo vino · azul marino · dorado · beige
+   Va DESPUÉS de CCSB.css y rediseno.css
+   ===================================================================== */
+:root {
+    --vino: #6B1424;
+    --vino-osc: #4A0D18;
+    --marino: #14254A;
+    --marino-osc: #0B1630;
+    --oro: #B8913F;
+    --oro-2: #D8B86E;
+    --oro-3: #8A6A2C;
+    --oro-claro: #EBD49E;
+    --beige: #F3E6CC;
+    --paper: #F5ECDA;
+    --paper-2: #FBF5EA;
+    --ink: #1C2747;
+    --ink-soft: #4A5372;
+    --morado: var(--marino);
+    --morado-osc: var(--marino-osc);
+    --lila: var(--vino);
+    --oro-grad: linear-gradient(180deg, #F0DCA6 0%, #CFA552 48%, #9C7530 100%);
+}
+body, html { background-color: var(--marino-osc) !important; }
+
+/* ---------- Títulos en vino sobre papel ---------- */
+.r-title, .r-card-title { color: var(--vino); }
+.r-title-light { color: var(--oro-claro); }
+.r-parent, .r-row-place { color: var(--vino); }
+.r-caps-title { color: var(--oro-3); }
+
+/* ---------- Secciones azul marino con brillo de estrellas ---------- */
+.r-dark {
+    color: #F7EEDE;
+    background:
+        radial-gradient(circle at 12% 18%, rgba(255,235,200,.40) 1.3px, transparent 2px),
+        radial-gradient(circle at 78% 42%, rgba(255,235,200,.30) 1.1px, transparent 1.8px),
+        radial-gradient(circle at 40% 80%, rgba(255,235,200,.28) 1.5px, transparent 2.2px),
+        radial-gradient(ellipse at 50% 0%, rgba(107,20,36,.35) 0%, transparent 60%),
+        linear-gradient(180deg, var(--marino) 0%, var(--marino-osc) 100%);
+    background-size: 140px 140px, 170px 170px, 120px 120px, 100% 100%, 100% 100%;
+}
+.r-cal-d.on { color: var(--vino-osc); }
+.r-cal-d.on::after { color: #E7A0A8; }
+.r-btn { background: linear-gradient(180deg, #DDB866 0%, #B8913F 55%, #8F6C2C 100%); }
+.r-btn-light { background: linear-gradient(180deg, #F7EAD0 0%, #E3C98E 100%); color: var(--vino-osc); }
+.r-card { border-color: #E3D2AE; box-shadow: inset 0 0 0 6px var(--paper-2), inset 0 0 0 7px #E6D3A8, 0 18px 30px -20px rgba(11,22,48,.45); }
+
+/* ---------- Portada ---------- */
+.hero-shade {
+    background:
+        linear-gradient(180deg, rgba(11,22,48,.35) 0%, rgba(11,22,48,0) 22%),
+        linear-gradient(0deg, rgba(11,22,48,.92) 0%, rgba(20,37,74,.55) 28%, rgba(20,37,74,0) 52%) !important;
+}
+.hero-section .hero-text { right: 4% !important; bottom: 5% !important; }
+.hero-section .names { font-size: clamp(3.8rem, 18vw, 6.4rem) !important; text-shadow: none !important; filter: drop-shadow(0 2px 6px rgba(5,10,25,.8)); }
+.hero-section .hero-kicker { font-family: 'Cinzel', serif !important; font-size: clamp(.8rem, 3.4vw, 1rem) !important; letter-spacing: .34em !important; text-transform: uppercase !important; order: 0 !important; margin-bottom: .2rem !important; color: var(--oro-claro) !important; }
+.hero-section .hero-surname { color: var(--beige); text-shadow: 0 1px 6px rgba(5,10,25,.9); margin: .2rem 0 .3rem; }
+.hero-section .hero-date { font-size: .9rem; margin-bottom: 1rem; }
+
+/* ---------- Intro ---------- */
+.modal-overlay.intro-overlay { background: var(--marino-osc) !important; }
+.intro-emblem { width: 150px !important; animation: none !important; filter: drop-shadow(0 0 14px rgba(255,220,160,.55)) !important; }
+.intro-hint { background: rgba(107,20,36,.55); border-color: rgba(235,212,158,.8); }
+.intro-skip { background: rgba(11,22,48,.55); }
+.intro-name { color: #F7EEDE; }
+.intro-rose { aspect-ratio: 287 / 364; width: 130px; }
+
+/* ---------- Cortina sobre el papel ---------- */
+.r-drape img.g-cortina {
+    position: absolute; top: -30px; left: 50%; transform: translateX(-50%);
+    width: min(104vw, 620px); height: auto;
+    filter: drop-shadow(0 8px 10px rgba(11,22,48,.35));
+}
+.r-open { padding-top: 7.5rem; }
+@media (min-width: 900px) { .r-drape img.g-cortina { width: 760px; top: -40px; } .r-open { padding-top: 10rem; } }
+
+/* ---------- Rosa encantada + rosas ---------- */
+.r-sunrow { gap: .4rem; }
+.r-sun.r-dome { width: 118px; animation: r-dome-glow 3.6s ease-in-out infinite; filter: drop-shadow(0 6px 10px rgba(107,20,36,.35)); }
+@keyframes r-dome-glow {
+    0%,100% { filter: drop-shadow(0 6px 10px rgba(107,20,36,.35)) drop-shadow(0 0 0 rgba(255,210,140,0)); }
+    50%     { filter: drop-shadow(0 6px 10px rgba(107,20,36,.35)) drop-shadow(0 0 16px rgba(255,210,140,.75)); }
+}
+.r-sun-flor { width: 92px; }
+.r-sun-flor.fl { transform: rotate(-18deg); }
+.r-sun-flor.fr { transform: rotate(14deg); }
+.r-crown.r-ornament { width: 150px; margin-top: .2rem; }
+.r-sheet { padding: 1.6rem 1rem; }
+.r-corner { position: absolute; width: 74px; height: auto; pointer-events: none; opacity: .95; }
+.r-corner-tl { top: -10px; left: -6px; }
+.r-corner-br { bottom: -8px; right: -6px; transform: rotate(180deg); }
+.r-sun-sm.r-fili { width: 190px; margin-top: .6rem; filter: none; }
+
+/* ---------- Foto ---------- */
+.r-arch::after { border-color: rgba(235,212,158,.9); }
+.r-photo-band { filter: drop-shadow(0 4px 6px rgba(11,22,48,.3)); }
+
+/* ---------- Decoraciones de secciones ---------- */
+.r-farol.r-candle { width: clamp(62px, 17vw, 100px); top: .2rem; filter: drop-shadow(0 0 16px rgba(255,200,120,.65)); }
+.r-details { position: relative; }
+.r-deco-ventana { position: absolute; z-index: 4; top: 1rem; right: 3%; width: clamp(64px, 17vw, 104px); height: auto; filter: drop-shadow(0 6px 10px rgba(11,22,48,.3)); pointer-events: none; }
+.r-flor.r-rosa-tallo { width: clamp(64px, 17vw, 96px); transform: rotate(-14deg); }
+.r-foot-fili { width: 210px; height: auto; display: block; margin: 0 auto .4rem; }
+.r-crown-sm.r-vitral { width: 84px; filter: drop-shadow(0 0 14px rgba(255,210,140,.45)); }
+@media (min-width: 900px) { .r-deco-ventana { right: calc(50% - 330px); } }
+
+/* ---------- Itinerario: objetos encantados ---------- */
+.r-tl-ico { background: radial-gradient(circle at 50% 40%, #FFFBF2 0%, var(--paper) 100%); box-shadow: 0 0 0 3px #C9A24A, 0 0 0 6px rgba(201,162,74,.25), 0 10px 18px -8px rgba(5,10,25,.7); }
+.r-tl-ico img { width: 64px; height: 64px; object-fit: contain; display: block; }
+
+/* ---------- Regalo: datos bancarios ---------- */
+.r-medallion { box-shadow: 0 0 0 3px #C9A24A, 0 0 0 7px rgba(201,162,74,.22), 0 16px 26px -12px rgba(5,10,25,.7); }
+.r-medallion-sobre img { width: 118px; }
+.r-bank {
+    max-width: 330px; margin: 0 auto; padding: 1.2rem 1rem 1.3rem;
+    border: 1.5px solid #C9A24A; border-radius: 22px;
+    background: linear-gradient(180deg, rgba(107,20,36,.28), rgba(11,22,48,.2));
+    box-shadow: inset 0 0 0 5px rgba(11,22,48,.0), inset 0 0 0 6px rgba(201,162,74,.35);
+}
+.r-bank-label { font-family: 'Cinzel', serif; font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; color: var(--oro-claro); margin: 0; }
+.r-bank-num { font-family: 'Cinzel', serif; font-weight: 600; font-size: clamp(1.6rem, 8vw, 2rem); letter-spacing: .12em; color: #fff; margin: .3rem 0 .2rem; user-select: all; -webkit-user-select: all; }
+.r-bank-holder { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; color: rgba(247,238,222,.92); margin: 0 0 .4rem; }
+.r-bank-holder b { color: var(--oro-claro); font-weight: 600; }
+
+/* ---------- Modal vestimenta ---------- */
+.dresscode-modal { background: linear-gradient(160deg, rgba(20,37,74,.98), rgba(11,22,48,.98)) !important; border-color: var(--oro) !important; }
+.modal-title-dark { color: var(--oro-claro) !important; }
+.dress-mirror { width: 96px; height: auto; display: block; margin: 0 auto .4rem; }
+.toast { background: linear-gradient(135deg, rgba(107,20,36,.96), rgba(74,13,24,.96)) !important; border-color: var(--oro) !important; }
+.music-button { background: linear-gradient(135deg, #D8B86E, #6B1424) !important; }
+
+/* ---------- Pétalos de rosa cayendo (reemplazan las linternas) ---------- */
+.sky-petals .sl { animation-name: petal-fall !important; }
+@keyframes petal-fall {
+    0%   { transform: translateY(-45vh); opacity: 0; }
+    12%  { opacity: var(--o, .85); }
+    85%  { opacity: var(--o, .85); }
+    100% { transform: translateY(45vh); opacity: 0; }
+}
+.sky-petals .sl img {
+    filter: drop-shadow(0 3px 4px rgba(40,5,12,.35)) !important;
+    animation: petal-spin 7s ease-in-out infinite;
+}
+@keyframes petal-spin {
+    0%   { transform: translateX(-12px) rotate(-30deg) rotateY(0deg); }
+    50%  { transform: translateX(12px) rotate(25deg) rotateY(60deg); }
+    100% { transform: translateX(-12px) rotate(-30deg) rotateY(0deg); }
+}
+.sky-petals .sl { transform-origin: center; }
+.sky-petals .sl:nth-child(3n) img { animation-duration: 9s; animation-direction: reverse; }
+.sky-petals .sl:nth-child(4n) img { animation-duration: 8s; }
+/* los pétalos de adelante más pequeños para no tapar la lectura */
+.sky-petals.sky-front .sl { --o: .7; max-width: 26px; }
+@media (prefers-reduced-motion: reduce) {
+    .sky-petals .sl, .sky-petals .sl img, .r-sun.r-dome { animation: none !important; }
+}
+
+/* ---------- Ajustes v2 ---------- */
+.r-open { padding-top: 3.2rem; }
+@media (min-width: 900px) { .r-open { padding-top: 4rem; } }
+.r-address { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; line-height: 1.4; color: var(--ink-soft); max-width: 300px; margin: -.2rem auto .7rem; }
+.r-medallion img { width: 96px; }
+.bank-modal { text-align: center; }
+.bank-modal-ico { width: 110px; height: auto; display: block; margin: 0 auto .3rem; }
+.bank-modal .r-bank { margin-top: .8rem; }
+.r-footer .r-crown-sm.r-vitral { margin-top: 1rem; }
+@media (min-width: 900px) { .r-cards { grid-template-columns: repeat(2, minmax(0, 320px)); } }
+
+/* ---------- Ajustes v3 ---------- */
+/* Portada fija: la foto se queda en su lugar y el contenido sube por encima */
+.hero-section { clip-path: inset(0); -webkit-clip-path: inset(0); }
+.hero-section .hero-photo,
+.hero-section .hero-photo-blur,
+.hero-section .hero-shade { position: fixed !important; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; }
+.hero-section .hero-photo-blur { inset: auto; top: -30px; left: -30px; width: calc(100% + 60px); height: calc(100lvh + 60px); }
+.content.r-content { z-index: 3; box-shadow: 0 -18px 30px -12px rgba(5,10,25,.55); }
+.sky-lanterns.sky-back { z-index: 4; }
+.sky-lanterns.sky-front { z-index: 8; }
+
+/* Foto del lugar en la tarjeta de la fiesta */
+.r-venue { display: block; width: calc(100% + 1.2rem); margin: .8rem -.6rem .6rem; padding: 0; border: 0; background: none; cursor: pointer; box-shadow: none; border-radius: 0; overflow: visible; }
+.r-venue img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
+
+/* Ícono de vestimenta ilustrado */
+.r-icon img.icon-vestimenta { width: 132px !important; height: auto !important; max-width: none; filter: drop-shadow(0 6px 8px rgba(11,22,48,.25)); }
+
